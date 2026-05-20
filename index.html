@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern fast food restaurant website">
+    <title>Feance</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/utilities.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/components/header.css">
+    <link rel="stylesheet" href="css/components/hero.css">
+    <link rel="stylesheet" href="css/components/deals.css">
+    <link rel="stylesheet" href="css/components/menu.css">
+    <link rel="stylesheet" href="css/components/about.css">
+    <link rel="stylesheet" href="css/components/booking.css">
+    <link rel="stylesheet" href="css/components/review.css">
+    <link rel="stylesheet" href="css/components/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/x-icon" href="assets/fav_icon/17.png">
+</head>
+
+<body>
+    <header id="home">
+        <nav>
+            <div class="container">
+                <div class="logo">
+                    <a href="">Feance</a>
+                </div>
+                <div class="nav-links">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#book-table">Book Table</a></li>
+                        <li><a href="#"><i class="fa-solid fa-user"></i></a></li>
+                        <li><a href="#"><i class="fa-solid fa-shopping-cart"></i></a></li>
+                        <li><a href="#"><i class="fa-solid fa-search"></i></a></li>
+                        <li><a href="#" class="order-btn">Order Online</a></li>
+                    </ul>
+                </div>
+                <div class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container">
+            <div class="hero">
+                <h1>Fast Food Restaurant</h1>
+                <p>
+                    Experience the perfect blend of taste, freshness and quality at Feance. From juicy burgers to
+                    delicious pizzas and crispy fries, we serve food crafted with passion to satisfy every craving.
+                </p>
+                <button>Order Now</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="deals container section-padding">
+        <div class="deals-box-main">
+            <div class="deals-box">
+                <div class="deals-img"><img src="assets/Img/3.jpg" alt="Zinger-Deal"></div>
+                <div class="deals-text">
+                    <h2>Tasty Thursday</h2>
+                    <h3>20% off</h3>
+                    <button>Order Now <i class="fa-solid fa-shopping-cart"></i></button>
+                </div>
+            </div>
+
+            <div class="deals-box">
+                <div class="deals-img"><img src="assets/Img/4.jpg" alt="Pizza-Deal"></div>
+                <div class="deals-text">
+                    <h2>Pizza Days</h2>
+                    <h3>15% off</h3>
+                    <button>Order Now <i class="fa-solid fa-shopping-cart"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu container section-padding" id="menu">
+        <div class="section-title">
+            <h1>Our Menu</h1>
+        </div>
+
+        <div class="nav-menu">
+            <ul>
+                <li><a href="#" id="menu-1">All</a></li>
+                <li><a href="#">Burger</a></li>
+                <li><a href="#">Pizza</a></li>
+                <li><a href="#">Pasta</a></li>
+                <li><a href="#">Fries</a></li>
+            </ul>
+        </div>
+
+        <div class="box-menu">
+            <div class="box-item">
+                <div class="box-img"><img src="assets/Img/5.png" alt="Delicious Pizza"></div>
+                <div class="box-text">
+                    <h2>Delicious Pizza</h2>
+                    <p>
+                        Made with fresh ingredients, rich cheese and authentic flavors, our delicious pizza is baked to
+                        perfection for an unforgettable taste experience.
+                    </p>
+                </div>
+                <div class="box-icon">
+                    <h3>$20</h3>
+                    <a href="#"><i class="fa-solid fa-shopping-cart"></i></a>
+                </div>
+            </div>
+
+            <div class="box-item">
+                <div class="box-img"><img src="assets/Img/6.png" alt="Delicious Burger"></div>
+                <div class="box-text">
+                    <h2>Delicious Burger</h2>
+                    <p>
+                        Our signature burgers are packed with juicy grilled patties, fresh vegetables and special
+                        sauces that deliver bold flavor in every bite.
+                    </p>
+                </div>
+                <div class="box-icon">
+                    <h3>$15</h3>
+                    <a href="#"><i class="fa-solid fa-shopping-cart"></i></a>
+                </div>
+            </div>
+
+            <div class="box-item">
+                <div class="box-img"><img src="assets/Img/7.png" alt="Delicious Pizza"></div>
+                <div class="box-text">
+                    <h2>Delicious Pizza</h2>
+                    <p>
+                        Made with fresh ingredients, rich cheese and authentic flavors, our delicious pizza is baked to
+                        perfection for an unforgettable taste experience.
+                    </p>
+                </div>
+                <div class="box-icon">
+                    <h3>$17</h3>
+                    <a href="#"><i class="fa-solid fa-shopping-cart"></i></a>
+                </div>
+            </div>
+
+            <div class="box-item">
+                <div class="box-img"><img src="assets/Img/8.png" alt="Delicious Pasta"></div>
+                <div class="box-text">
+                    <h2>Delicious Pasta</h2>
+                    <p>
+                        Enjoy creamy and flavorful pasta prepared with fresh ingredients and perfectly balanced
+                        seasonings for a satisfying meal.
+                    </p>
+                </div>
+                <div class="box-icon">
+                    <h3>$18</h3>
+                    <a href="#"><i class="fa-solid fa-shopping-cart"></i></a>
+                </div>
+            </div>
+
+            <div class="box-item">
+                <div class="box-img"><img src="assets/Img/9.png" alt="French Fries"></div>
+                <div class="box-text">
+                    <h2>French Fries</h2>
+                    <p>
+                        Golden, crispy, and perfectly seasoned fries served hot and fresh to complement every meal at
+                        Feance.
+                    </p>
+                </div>
+                <div class="box-icon">
+                    <h3>$15</h3>
+                    <a href="#"><i class="fa-solid fa-shopping-cart"></i></a>
+                </div>
+            </div>
+
+            <div class="box-item">
+                <div class="box-img"><img src="assets/Img/16.png" alt="Delicious Pizza"></div>
+                <div class="box-text">
+                    <h2>Delicious Pizza</h2>
+                    <p>
+                        Made with fresh ingredients, rich cheese and authentic flavors, our delicious pizza is baked to
+                        perfection for an unforgettable taste experience.
+                    </p>
+                </div>
+                <div class="box-icon">
+                    <h3>$15</h3>
+                    <a href="#"><i class="fa-solid fa-shopping-cart"></i></a>
+                </div>
+            </div>
+            <div class="box-item">
+                <div class="box-img"><img src="assets/Img/10.png" alt="Tasty Burger"></div>
+                <div class="box-text">
+                    <h2>Tasty Burger</h2>
+                    <p>
+                        Our signature burgers are packed with juicy grilled patties, fresh vegetables and special
+                        sauces that deliver bold flavor in every bite.
+                    </p>
+                </div>
+                <div class="box-icon">
+                    <h3>$12</h3>
+                    <a href="#"><i class="fa-solid fa-shopping-cart"></i></a>
+                </div>
+            </div>
+
+            <div class="box-item">
+                <div class="box-img"><img src="assets/Img/11.png" alt="Tasty Burger"></div>
+                <div class="box-text">
+                    <h2>Tasty Burger</h2>
+                    <p>
+                        Our signature burgers are packed with juicy grilled patties, fresh vegetables and special
+                        sauces that deliver bold flavor in every bite.
+                    </p>
+                </div>
+                <div class="box-icon">
+                    <h3>$14</h3>
+                    <a href="#"><i class="fa-solid fa-shopping-cart"></i></a>
+                </div>
+            </div>
+
+            <div class="box-item">
+                <div class="box-img"><img src="assets/Img/12.png" alt="Delicious Pasta"></div>
+                <div class="box-text">
+                    <h2>Delicious Pasta</h2>
+                    <p>
+                        Enjoy creamy and flavorful pasta prepared with fresh ingredients and perfectly balanced
+                        seasonings for a satisfying meal.
+                    </p>
+                </div>
+                <div class="box-icon">
+                    <h3>$10</h3>
+                    <a href="#"><i class="fa-solid fa-shopping-cart"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <button>View More</button>
+        </div>
+
+    </section>
+
+    <section class="about container section-padding" id="about">
+        <div class="about-banner">
+            <img src="assets/Img/13.png" alt="Banner">
+        </div>
+
+        <div class="about-text">
+            <h1>We are Feance</h1>
+            <p>
+                At Feance, we believe great food brings people together. Our mission is to serve fresh, flavorful and
+                high quality meals in a welcoming environment. Every dish is prepared with care to deliver a memorable
+                dining experience for our customers.
+            </p>
+            <button>Read More</button>
+        </div>
+    </section>
+
+    <section class="book-table container section-padding" id="book-table">
+        <div class="book-table-form">
+            <h1>Book Table</h1>
+            <form>
+                <label for="Name">
+                    <input type="text" name="Name" id="Name" placeholder="Your Name" required>
+                </label>
+                <label for="Number">
+                    <input type="tel" name="Number" id="Number" placeholder="Phone Number" required>
+                </label>
+                <label for="Email">
+                    <input type="email" name="Email" id="Email" placeholder="Your Email" required>
+                </label>
+                <label for="Seats">
+                    <select name="Seats" id="Seats" required>
+                        <option value="persons">How many persons?</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </label>
+                <label for="Date">
+                    <input type="date" name="Date" id="Date">
+                </label>
+                <label for="Button">
+                    <input type="submit" value="Book Now">
+                </label>
+            </form>
+        </div>
+
+        <div class="google-map">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d435519.2273943813!2d74.00472901005566!3d31.4831036647255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190483e58107d9%3A0xc23abe6ccc7e2462!2sLahore%2C%20Pakistan!5e0!3m2!1sen!2s!4v1779193085905!5m2!1sen!2s"
+                style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <section class="review container section-padding">
+        <div class="section-title">
+            <h1>What Says Our Customer</h1>
+        </div>
+
+        <div class="review-box-main">
+            <div class="review-box">
+                <div class="review-box-text">
+                    <p>
+                        The food quality was amazing and the service was excellent. The atmosphere felt modern and
+                        welcoming.
+                    </p>
+                    <h2>Mike Hamell</h2>
+                    <p>Food Blogger</p>
+                </div>
+
+                <div class="review-img">
+                    <img src="assets/Img/15.jpg" alt="Mike Hamell">
+                </div>
+            </div>
+
+            <div class="review-box">
+                <div class="review-box-text">
+                    <p>
+                        I really enjoyed the burgers and pizza. Everything tasted fresh and delicious, and the staff was
+                        very friendly and professional.
+                    </p>
+                    <h2>Moana Michell</h2>
+                    <p>Regular Customer</p>
+                </div>
+
+                <div class="review-img">
+                    <img src="assets/Img/14.jpg" alt="Moana Michell">
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar-icon">
+            <div class="sidebar-btn">
+                <i class="fa-solid fa-chevron-left"></i>
+            </div>
+            <div class="sidebar-btn">
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer container">
+            <div class="contact-box">
+                <h1>Contact Us</h1>
+                <a href="#"><i class="fa-solid fa-location-dot"></i>Rajanpur</a>
+                <a href="#"><i class="fa-solid fa-phone"></i>+92 3428807448</a>
+                <a href="#"><i class="fa-regular fa-envelope"></i>farhanbosan85@gmail.com</a>
+            </div>
+
+            <div class="footer-about">
+                <div class="footer-about-text">
+                    <a href="#home">
+                        <h1>Feance</h1>
+                    </a>
+
+                    <p>
+                        Feance is dedicated to serving delicious fast food with quality ingredients, excellent service
+                        and a modern dining experience for every customer.
+                    </p>
+                </div>
+
+                <div class="footer-social-icon">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+
+            <div class="timing-box">
+                <h1>Opening Hours</h1>
+                <p>Everyday</p>
+                <p>10.00 Am - 10.00 Pm</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="copyright container">
+        <p>© 2024 All Rights Reserved By Fury</p>
+        <p>© Distributed By Muhammad Farhan</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

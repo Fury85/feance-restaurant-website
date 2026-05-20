@@ -1,0 +1,52 @@
+.about{
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    background-color:var(--page-bg);
+}
+
+.about-banner{
+    width: 100%;
+    max-width: 450px;
+}
+
+.about-banner img{
+    width:100%;
+    max-width:500px;
+}
+
+.about-text{
+    width: 100%;
+    max-width: 450px;
+    color: var(--main-text);
+}
+
+.about-text h1{
+    color: var(--main);
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.about-text p{
+    margin: 30px 0;
+    font-size: 1.3rem;
+    line-height: 1.6;
+}
+
+.about-text button{
+    padding: 15px 50px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 45px;
+    color: var(--main-text);
+    background-color: var(--main);
+    transition: all 0.5s ease-in-out;
+}
+.about-text button:hover{
+    background-color:var(--btn-bg);
+    cursor: pointer;
+}

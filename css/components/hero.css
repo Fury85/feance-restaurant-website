@@ -1,0 +1,50 @@
+.hero{
+    width: 100%;
+    max-width: 700px;
+    color: var(--main-text);
+    padding: 160px 0;
+    animation:fadeUp 1s ease;
+}
+
+.hero h1{
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero p{
+    max-width:600px;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    font-weight: 600;
+    margin: 40px 0;
+}
+
+.hero button{
+    padding: 12px 40px;
+    border: none;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border-radius: 45px;
+    color: var(--main-text);
+    background-color: var(--main);
+    transition: all 0.5s ease-in-out;
+}
+
+.hero button:hover{
+    background-color:var(--btn-bg);
+    cursor: pointer;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}

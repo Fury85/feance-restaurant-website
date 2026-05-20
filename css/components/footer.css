@@ -1,0 +1,93 @@
+.footer{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 80px 0;
+    color: var(--main-text);
+    background-color:var(--page-bg);
+}
+
+.footer h1 {
+    color: var(--main);
+}
+
+.contact-box{
+    width: 100%;
+    max-width: 320px;
+}
+
+.contact-box a{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+    margin: 13px 0;
+    font-size: 1.2rem;
+    color: var(--main-text);
+    transition: all 0.5s ease-in-out;
+}
+
+.contact-box a:hover{
+    color: var(--main);
+}
+
+.footer-about{
+    width: 100%;
+    max-width: 330px;
+}
+
+.footer-about a{
+    text-decoration: none;
+    color: var(--main-text);
+    transition: all 0.5s ease-in-out;
+}
+
+.footer-about a:hover{
+    color: var(--main);
+}
+
+.footer-social-icon{
+    display: flex;
+    font-size: 1.4rem;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.footer-social-icon a{
+    text-decoration: none;
+    color: var(--main-text);
+}
+
+.footer-social-icon a i{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color:var(--page-bg);
+    background-color: var(--main-text);
+    transition: all 0.5s ease-in-out;
+}
+
+.footer-social-icon a i:hover{
+    color: var(--main);
+    transform: rotate(360deg);
+}
+
+.timing-box{
+    width: 100%;
+    max-width: 260px;
+}
+
+.timing-box p{
+    margin: 10px 0;
+}
+
+.copyright{
+    text-align: center;
+    font-size: 1.3rem;
+    color: var(--main-text);
+    background-color: var(--page-bg);
+}

@@ -1,0 +1,546 @@
+/* Tablet */
+@media  (max-width:991px){
+
+    /* Container */
+    .container {
+        padding: 60px 30px;
+    }
+
+    /* Navbar */
+
+    nav .container{
+        padding: 0 30px;
+    }
+    nav {
+        padding: 20px 0;
+    }
+
+    .logo a {
+    font-size: 1.5rem;
+    }
+
+    .nav-links ul {
+        gap: 15px;
+    }
+
+    .nav-links ul li a {
+    font-size: 1rem;
+    font-weight: 500;
+    }
+
+    .order-btn {
+    border: none;
+    padding: 6px 14px;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 0;
+        padding-top: 80px;
+        max-width: 550px;
+    }
+
+    .hero h1{
+    font-size: 2.5rem;
+    font-weight: 600;
+    }
+
+    .hero p{
+    max-width:450px;
+    font-size: 1rem;
+    line-height: 1.5;
+    font-weight: 500;
+    }
+
+    .hero button{
+    padding: 10px 30px;
+    border: none;
+    font-size: 1rem;
+    border-radius: 45px;
+    }
+
+    /* Deals Box */
+    .deals-box-main{
+    gap: 18px;
+    }
+
+    .deals-box {
+        max-width: 345px;
+    }
+
+    .deals-img {
+        max-width: 140px;
+        max-height: 140px;
+    }
+
+    .deals-text {
+    padding: 0 10px;
+    }
+
+    .deals .deals-box .deals-text h2 {
+    font-size: 1.1rem;
+    }
+
+    .deals .deals-box .deals-text h3 {
+        font-size: 0.9rem;
+    }
+
+    .deals .deals-box .deals-text button {
+    padding: 8px 20px;
+    font-size: 1rem;
+    }
+
+    /* Menu */
+    .section-title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    }
+
+    .menu .nav-menu ul{
+    gap: 20px;
+    }
+
+    .menu .nav-menu ul li a{
+    font-size: 1rem;
+    }
+
+    #menu-1{
+    padding: 8px 20px;
+    }
+
+    .box-item{
+    max-width: 320px;
+    margin: 15px;
+    }
+
+    .box-img{
+    max-width: 100%;
+    min-height: 200px;
+    padding: 20px 0;
+    }
+
+    .box-menu .box-item .box-img img{
+    max-width: 150px;
+    max-height: 200px;
+    }
+
+    .box-text{
+    padding: 8px 15px;
+}
+
+    .box-menu h2{
+        font-size: 1.3rem;
+    }
+
+    .box-menu p{
+        font-size: 0.8rem;
+        margin: 5px 0;
+    }
+
+    .box-icon{
+        margin: 10px 15px;
+    }
+
+    .box-menu i{
+        padding: 7px;
+        font-size: 1.1rem;
+    }
+
+    .menu button{
+        padding: 10px 45px;
+        margin: 30px 0;
+        font-size: 1.1rem;
+    }
+
+    /* About */
+    .about{
+        gap: 40px;
+        padding: 20px 0;
+    }
+
+    .about-banner{
+        max-width: 340px;
+    }  
+
+    .about-banner img {
+        max-width: 400px;
+    }
+
+    .about-text{
+        max-width: 340px;
+    }
+
+    .about-text h1{
+        font-size: 2rem;
+    }
+
+    .about-text p{
+        margin: 20px 0;
+        font-size: 1rem;
+        line-height: 1.3;
+    }
+
+    .about-text button{
+        padding: 10px 40px;
+        font-size: 1rem;
+    }
+
+    /* Book Table */
+    .book-table{
+        gap: 40px;
+    }
+
+    .book-table-form{
+        max-width: 330px;
+    }
+
+    .book-table-form h1{
+        font-size: 2rem;
+        margin: 20px 0;
+    }
+
+    .book-table-form label{
+        margin: 15px 0;
+    }
+
+    .book-table-form form input,
+    .book-table-form form select{
+        max-width: 300px;
+        padding: 8px;
+        font-size: 1rem;
+    }
+
+    .google-map{
+        max-width: 330px;
+    }
+
+    .google-map iframe {
+        max-width: 300px; 
+        min-height: 300px;
+    }   
+
+    /* Review */
+    .review-box-main{
+        gap: 40px;
+    }
+
+    .review-box{
+        max-width: 330px;
+    }
+
+    .review-box-text{
+        padding: 10px;
+        margin: 15px 0;
+    }
+
+    .review-box-text h2 {
+        font-size: 1.2rem;
+        margin: 8px 0; 
+    }
+
+    .review-box-text p {
+        font-size: 0.9rem;
+        line-height:1.3;
+    }
+
+    .review-img{
+        width: 150px;
+        height: 150px;
+    }
+
+    /* Footer */
+
+    .footer{
+        gap: 10px;
+    }
+
+    .footer h1 {
+        font-size: 1.6rem;
+    }
+
+    .contact-box{
+        max-width: 260px;
+    }
+
+    .contact-box a{
+        gap: 10px;
+        margin: 10px 0;
+        font-size: 1rem;
+    }
+
+    .footer-about{
+        max-width: 200px;
+    }
+
+    .footer-about p {
+        font-size: 0.9rem;
+    } 
+
+    .footer-social-icon{
+        font-size: 1.1rem;
+        gap: 8px;
+        margin: 8px 0;
+    }
+
+    .footer-social-icon a i{
+        width: 30px;
+        height: 30px;
+    }
+
+    .timing-box{
+        max-width: 200px;
+    }
+
+    .copyright{
+        padding: 10px 30px;
+    }
+}
+
+/* Mobile */
+@media (max-width:767px){
+    /* Container */
+
+    /* Section Title */
+    .section-title {
+        font-size: 1rem;
+    }
+
+    /* Navbar */
+    .hamburger {
+        display: block;
+        color: var(--main-text);
+    }
+
+    .nav-links {
+        display: none;
+        position:absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--page-bg);
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Hero */
+    .hero {
+        max-width: 450px;
+    }
+
+    .hero h1{
+        font-size: 2rem;
+    }
+
+    .hero p{
+        max-width: 400px;
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+
+    .hero button{
+    padding: 8px 20px;
+    }
+
+    /* Deals */
+    .deals-box {
+        max-width: 80%;
+    }
+
+    .deals .deals-box .deals-text button {
+        padding: 10px 15px;
+        font-size: 1rem;
+    }
+
+    /* Menu */
+    .menu .nav-menu ul li a {
+        font-size: 0.9rem;
+    }
+
+    .box-menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box-item {
+        margin: 20px;
+    }
+
+    /* About */
+    .about {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-banner{
+        max-width: 250px;
+    }  
+
+    .about-banner img {
+        max-width: 300px;
+    }
+
+    .about-text{
+        max-width: 250px;
+    }
+
+    .about-text h1{
+        font-size: 1.5rem;
+    }
+
+    .about-text p{
+        font-size: 0.9rem;
+        font-weight: 300;
+    }
+
+    .about-text button{
+        padding: 6px 20px;
+    }
+
+    /* Book Table */
+
+    .book-table{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .book-table-form{
+        max-width: 100%;
+    }
+
+    /* Review */
+    .review-box{
+        max-width: 100%;
+    }
+
+    .review-img{
+        width: 130px;
+        height: 130px;
+    }
+
+    /* Footer */
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 30px;
+    }
+
+    .contact-box,
+    .footer-about,
+    .timing-box {
+        width: 100%;
+        max-width: 230px;
+    }
+
+}
+
+/* Small Mobile */
+@media (max-width:480px){
+    /* Section Title */
+
+    /* Navbar */
+    .hamburger {
+        font-size: 1.5rem;
+    }
+
+    /* Hero */
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        max-width: 250px;
+        font-size: 0.9rem;
+        font-weight: 100;
+    }
+
+    /* Deals */ 
+    .deals-box {
+        max-width: 100%;
+    }
+
+    .deals-img {
+        max-width: 100px;
+        max-height: 100px;
+    }
+
+    .deals .deals-box .deals-text h2 {
+        font-size: 0.9rem;
+    }
+
+    .deals .deals-box .deals-text h3 {
+        margin: 8px 0;
+    }
+
+    .deals .deals-box .deals-text button {
+        padding: 5px 8px;
+        font-size: 0.8rem;
+    }
+
+    /* Menu */
+    .menu .nav-menu ul {
+        gap: 10px;
+    }
+
+    .box-item {
+        margin: 20px 0;
+    }
+
+    /* About */
+    .about-banner {
+        max-width: 180px;
+    }
+    
+    .about-text h1 {
+        font-size: 1.4rem;
+    }
+
+    .about-text p {
+        font-size: 0.8rem;
+        font-weight: normal;
+    }
+
+    .about-text button {
+        padding: 5px 15px;
+        font-weight: 500;
+        font-size: 0.9rem;
+    }
+
+    /* Book Table */
+    .google-map iframe {
+        max-width: 200px;
+        min-height: 200px;
+    }
+
+    /* Review */
+    .review-box-text p {
+        line-height: 1.2;
+    }
+
+    .review-img {
+        width: 115px;
+        height: 115px;
+    }
+
+    .sidebar-icon {
+        padding: 40px 0 0 0;
+    }
+
+    /* Footer */
+    .copyright {
+        padding: 0 30px;
+        font-size: 1rem;
+    }
+
+    .copyright :nth-child(1) {
+        margin-bottom: 10px;
+    }
+}

@@ -1,0 +1,127 @@
+.menu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-menu{
+    margin: 15px 0;
+    background-color: var(--main-text);
+}
+
+.menu .nav-menu ul{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap: 30px;
+    list-style: none;
+}
+
+.menu .nav-menu ul li a{
+    text-decoration: none;
+    color: var(--page-bg);
+    font-size: 1.2rem;
+    font-weight: 500;
+    transition: all 0.5s ease-in-out;
+}
+
+#menu-1{
+    padding: 10px 25px;
+    border-radius: 30px;
+    color: var(--main-text);
+    background-color:var(--page-bg);
+}
+
+.menu .nav-menu ul li a:hover{
+    color: var(--btn-bg);
+}
+
+.box-menu{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    color: var(--main-text);
+    background-color: var(--main-text);
+}
+
+.box-item{
+    width:100%;
+    max-width:400px;
+    background-color:var(--page-bg);
+    border-radius: 15px;
+    margin: 20px;
+    transition:all 0.4s ease;
+}
+
+.box-item:hover{
+    transform:translateY(-10px);
+}
+
+.box-img{
+    width: 100%;
+    max-width: 450px;
+    min-height: 300px;
+    padding: 40px 0;
+    text-align: center;
+    border-radius:12px 12px 0 45px;
+    background-color:var(--img-bg);
+}
+
+.box-menu .box-item .box-img img{
+    width: 100%;
+    max-width: 220px;
+    max-height: 300px;
+    transition: all 0.5s ease-in-out;
+}
+
+.box-item:hover img{
+    transform:scale(1.1);
+}
+
+.box-text{
+    padding: 25px;
+}
+
+.box-menu p{
+    margin: 10px 0;
+}
+
+.box-icon{
+    margin: 15px 25px; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.box-menu i{
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    color: var(--main-text);
+    background-color: var(--main);
+    transition: all 0.5s ease-in-out;
+}
+
+.box-menu i:hover{
+    background-color: var(--btn-bg);
+    transform:scale(1.1);
+}
+
+.menu button{
+    padding: 15px 60px;
+    margin: 50px 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 45px;
+    color: var(--main-text);
+    background-color: var(--main);
+    transition: all 0.5s ease-in-out; 
+}
+
+.menu button:hover{
+    background-color:var(--btn-bg);
+    cursor: pointer;
+}
